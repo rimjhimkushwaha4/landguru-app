@@ -1,0 +1,125 @@
+.container {
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+body {
+  color: #02073E;
+}
+
+section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.swiper-pagination-bullet {
+  background-color: #EF9E48 !important;
+}
+
+
+section.faq .accordion {
+  max-width: 900px;
+  margin: auto;
+}
+
+.accordion__button {
+  background-color: #fff !important;
+  position: relative;
+  padding-left: 50px !important;
+}
+
+.accordion__button::before {
+  content: "+" !important;
+  width: 25px !important;
+  height: 25px !important;
+  background: #3FDBB1;
+  font-size: 28px;
+  border-radius: 50%;
+  color: #fff;
+  position: absolute;
+  top: auto;
+  left: 15px;
+  border-bottom: unset !important;
+  border-right: unset !important;
+  margin-right: 0px !important;
+  transform: unset !important;
+  display: flex !important;
+  /* align-items: center; */
+  justify-content: center;
+  line-height: 20px;
+}
+
+.accordion {
+  border: none !important;
+  border-radius: 2px;
+}
+
+.accordion__button[aria-expanded='true']::before,
+.accordion__button[aria-selected='true']::before {
+  transform: rotate(45deg) !important;
+}
+
+.accordion__heading {
+  color: #0F2137;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.accordion__panel {
+  padding-top: 5px !important;
+
+}
+
+.accordion__panel p {
+  padding: 5px;
+  color: #343D48;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+@media (max-width:1320) {
+  .container {
+    max-width: 1140px;
+  }
+
+}
+
+@media (max-width:1200) {
+  .container {
+    max-width: 960px;
+  }
+
+}
+
+@media (max-width:992) {
+  .container {
+    max-width: 720px;
+  }
+
+  section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+}
+
+@media (max-width:768px) {
+  .container {
+    max-width: 540px;
+  }
+
+}
+
+@media (max-width:576px) {
+  .container {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  section {
+    padding-top: 30px;
+    padding-bottom: 20px;
+  }
+
+}
